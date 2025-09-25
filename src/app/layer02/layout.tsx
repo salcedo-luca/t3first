@@ -15,11 +15,9 @@ export default function LayoutPage02({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en">
       <body className={`${geist.variable}`}>
         <div className="w-full">Second Layout YEAH!</div>
         {children}
       </body>
-    </html>
   );
 }
